@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+.env/
+*.sqlite3
+*.log
+*.pot
+*.mo
+*.pyo
+*.pyd
+*.db
+*.DS_Store
+*.so
+*.bak
+*.swp
+*.tmp
+*.orig
+*.idea/
+.vscode/
+.envrc
+.env.*
+# VS Code settings
+.settings/
